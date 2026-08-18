@@ -384,18 +384,6 @@ private fun BlurScene(modifier: Modifier = Modifier) {
     }
 }
 
-private fun Modifier.compatBlur(radius: Dp): Modifier {
-    return if (Build.VERSION.SDK_INT >= 31) {
-        blur(radius)
-    } else {
-        graphicsLayer {
-            alpha = 0.78f
-            scaleX = 1.03f
-            scaleY = 1.03f
-        }
-    }
-}
-
 @Composable
 fun MetaballDemo() {
     val infinite = rememberInfiniteTransition(label = "meta")

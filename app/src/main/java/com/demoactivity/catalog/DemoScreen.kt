@@ -19,7 +19,9 @@ import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
+import com.demoactivity.compose.AppEnterExitDemo
 import com.demoactivity.compose.ArcRotationDemo
+import com.demoactivity.compose.BouncySheetDemo
 import com.demoactivity.compose.CardFlipDemo
 import com.demoactivity.compose.ClockDemo
 import com.demoactivity.compose.ColorMorphDemo
@@ -27,12 +29,18 @@ import com.demoactivity.compose.ConfettiDemo
 import com.demoactivity.compose.ContentSizeDemo
 import com.demoactivity.compose.CounterDemo
 import com.demoactivity.compose.CrossfadeDemo
+import com.demoactivity.compose.DepthOfFieldDemo
+import com.demoactivity.compose.DialogBlurShadowDemo
+import com.demoactivity.compose.DynamicIslandDemo
 import com.demoactivity.compose.EasingDemo
 import com.demoactivity.compose.FabSpringDemo
 import com.demoactivity.compose.GaussianBlurDemo
+import com.demoactivity.compose.GradientBlurDemo
 import com.demoactivity.compose.HeartDemo
+import com.demoactivity.compose.LiquidGlassDemo
 import com.demoactivity.compose.LottieDemo
 import com.demoactivity.compose.MaterialMotionDemo
+import com.demoactivity.compose.MediaGlowDemo
 import com.demoactivity.compose.MetaballDemo
 import com.demoactivity.compose.PacmanDemo
 import com.demoactivity.compose.ParticleFieldDemo
@@ -49,6 +57,7 @@ import com.demoactivity.compose.VisibilityDemo
 import com.demoactivity.compose.WaterRippleDemo
 import com.demoactivity.compose.WaveFieldDemo
 import com.demoactivity.compose.WaveRingsDemo
+import com.demoactivity.compose.WidgetBlurDemo
 import com.demoactivity.xml.XmlHostDemo
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -79,6 +88,10 @@ fun DemoScreen(
             DemoId.WaterRipple,
             DemoId.ParticleField,
             DemoId.Metaball,
+            DemoId.LiquidGlass,
+            DemoId.DynamicIsland,
+            DemoId.AppEnterExit,
+            DemoId.BouncySheet,
             -> false
             DemoId.ContentSize,
             DemoId.Visibility,
@@ -99,6 +112,11 @@ fun DemoScreen(
             DemoId.ArcRotation,
             DemoId.WaveField,
             DemoId.GaussianBlur,
+            DemoId.GradientBlur,
+            DemoId.WidgetBlur,
+            DemoId.DialogBlurShadow,
+            DemoId.DepthOfField,
+            DemoId.MediaGlow,
             DemoId.Presets,
             DemoId.MaterialMotion,
             DemoId.Lottie,
@@ -154,6 +172,15 @@ private fun DemoBody(id: DemoId) {
         DemoId.ParticleField -> ParticleFieldDemo()
         DemoId.GaussianBlur -> GaussianBlurDemo()
         DemoId.Metaball -> MetaballDemo()
+        DemoId.LiquidGlass -> LiquidGlassDemo()
+        DemoId.GradientBlur -> GradientBlurDemo()
+        DemoId.WidgetBlur -> WidgetBlurDemo()
+        DemoId.DialogBlurShadow -> DialogBlurShadowDemo()
+        DemoId.DynamicIsland -> DynamicIslandDemo()
+        DemoId.DepthOfField -> DepthOfFieldDemo()
+        DemoId.AppEnterExit -> AppEnterExitDemo()
+        DemoId.BouncySheet -> BouncySheetDemo()
+        DemoId.MediaGlow -> MediaGlowDemo()
         DemoId.Presets -> PresetDemo()
         DemoId.MaterialMotion -> MaterialMotionDemo()
         DemoId.Lottie -> LottieDemo()

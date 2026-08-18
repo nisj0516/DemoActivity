@@ -25,6 +25,7 @@ Java / XML 作为补充：tween、`ObjectAnimator`、`AnimatedVectorDrawable`，
 | 手势 | 滑动卡片、滑动确认、径向菜单 |
 | 粒子与场域 | 彩屑、波形场 |
 | 高级效果 | 水波纹高度场、粒子喷泉/雪/火星、高斯模糊与毛玻璃、Metaball 液滴 |
+| 系统级特效 | 拟液态光感、渐变模糊、控件模糊、弹框模糊+阴影、灵动岛、景深、应用进出、下拉 Q 弹、多媒体光感 |
 | 预设 | Bounce / Shake / Pulse / Fade / Zoom / Flip / RubberBand |
 | 第三方库 | [Lottie Compose](https://github.com/airbnb/lottie-android)、[Material Motion Compose](https://github.com/fornewid/material-motion-compose) |
 | Java / XML | `res/anim`、`res/animator`、AVD |
