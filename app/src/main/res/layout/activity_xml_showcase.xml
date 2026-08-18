@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/xml_showcase_title"
+            android:textColor="@color/on_surface"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="280dp"
+            android:layout_marginTop="24dp"
+            android:background="@color/surface">
+
+            <View
+                android:id="@+id/stageCard"
+                android:layout_width="96dp"
+                android:layout_height="96dp"
+                android:layout_gravity="center"
+                android:background="@drawable/xml_stage_card" />
+
+            <ImageView
+                android:id="@+id/avdView"
+                android:layout_width="96dp"
+                android:layout_height="96dp"
+                android:layout_gravity="center"
+                android:contentDescription="@string/xml_avd"
+                android:src="@drawable/avd_play_pause"
+                android:visibility="gone" />
+        </FrameLayout>
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:columnCount="2"
+            android:useDefaultMargins="true">
+
+            <Button
+                android:id="@+id/btnBounce"
+                android:layout_width="0dp"
+                android:layout_columnWeight="1"
+                android:text="@string/xml_bounce" />
+
+            <Button
+                android:id="@+id/btnShake"
+                android:layout_width="0dp"
+                android:layout_columnWeight="1"
+                android:text="@string/xml_shake" />
+
+            <Button
+                android:id="@+id/btnFade"
+                android:layout_width="0dp"
+                android:layout_columnWeight="1"
+                android:text="@string/xml_fade" />
+
+            <Button
+                android:id="@+id/btnRotate"
+                android:layout_width="0dp"
+                android:layout_columnWeight="1"
+                android:text="@string/xml_rotate" />
+
+            <Button
+                android:id="@+id/btnSlide"
+                android:layout_width="0dp"
+                android:layout_columnWeight="1"
+                android:text="@string/xml_slide" />
+
+            <Button
+                android:id="@+id/btnAvd"
+                android:layout_width="0dp"
+                android:layout_columnWeight="1"
+                android:text="@string/xml_avd" />
+        </GridLayout>
+    </LinearLayout>
+</ScrollView>
