@@ -4,8 +4,8 @@ import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.Crossfade
 import androidx.compose.animation.SharedTransitionLayout
+import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.Animatable
-import androidx.compose.animation.rememberSharedContentState
 import androidx.compose.animation.core.Easing
 import androidx.compose.animation.core.FastOutLinearInEasing
 import androidx.compose.animation.core.FastOutSlowInEasing
@@ -13,7 +13,6 @@ import androidx.compose.animation.core.LinearEasing
 import androidx.compose.animation.core.LinearOutSlowInEasing
 import androidx.compose.animation.core.RepeatMode
 import androidx.compose.animation.core.Spring
-import androidx.compose.animation.core.animateColorAsState
 import androidx.compose.animation.core.animateDpAsState
 import androidx.compose.animation.core.animateFloat
 import androidx.compose.animation.core.animateFloatAsState
@@ -119,25 +118,30 @@ fun VisibilityDemo() {
     var visible by remember { mutableStateOf(true) }
     Column(horizontalAlignment = Alignment.CenterHorizontally) {
         DemoStage {
-            AnimatedVisibility(
-                visible = visible,
-                enter = fadeIn() + slideInVertically { it / 2 } + scaleIn(initialScale = 0.85f),
-                exit = fadeOut() + slideOutVertically { it / 2 },
-            ) {
-                Box(
-                    Modifier
-                        .size(140.dp)
-                        .clip(RoundedCornerShape(28.dp))
-                        .background(AccentPink),
-                    contentAlignment = Alignment.Center,
-                ) {
-                    Text("Hello", color = Color.White, fontSize = 22.sp, fontWeight = FontWeight.Bold)
-                }
-            }
+            VisibilityCard(visible = visible)
         }
         Spacer(Modifier.height(12.dp))
         Button(onClick = { visible = !visible }) {
             Text(if (visible) "隐藏" else "显示")
+        }
+    }
+}
+
+@Composable
+private fun VisibilityCard(visible: Boolean) {
+    AnimatedVisibility(
+        visible = visible,
+        enter = fadeIn() + slideInVertically { it / 2 } + scaleIn(initialScale = 0.85f),
+        exit = fadeOut() + slideOutVertically { it / 2 },
+    ) {
+        Box(
+            Modifier
+                .size(140.dp)
+                .clip(RoundedCornerShape(28.dp))
+                .background(AccentPink),
+            contentAlignment = Alignment.Center,
+        ) {
+            Text("Hello", color = Color.White, fontSize = 22.sp, fontWeight = FontWeight.Bold)
         }
     }
 }
