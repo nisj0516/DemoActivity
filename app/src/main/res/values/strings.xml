@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">动效合集</string>
+    <string name="xml_showcase_title">XML / Java 动效</string>
+    <string name="xml_bounce">弹跳 Bounce</string>
+    <string name="xml_shake">抖动 Shake</string>
+    <string name="xml_fade">淡入 Fade</string>
+    <string name="xml_rotate">旋转 Rotate</string>
+    <string name="xml_slide">滑入 Slide</string>
+    <string name="xml_avd">矢量 Morph</string>
+</resources>
