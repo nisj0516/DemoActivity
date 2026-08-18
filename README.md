@@ -6,15 +6,16 @@ Java / XML 作为补充：tween、`ObjectAnimator`、`AnimatedVectorDrawable`，
 
 ## 怎么跑
 
-1. Android Studio 打开本仓库（Giraffe / Koala 或更新，JDK 17）。
-2. Sync Gradle，连接设备或模拟器。
-3. 运行 `app`。
+推荐在 Android Studio 里直接 Run `app`（JDK 17，模拟器建议 Android 12 / API 31 以上，模糊效果才完整）。
 
-命令行（已安装 Android SDK）：
+不要用 Windows 双击 APK。雷电 / MuMu / 夜神里出现 **错误码 -2**，一般是安装器解析失败：文件不完整，或不要走模拟器自带商店式安装。用 adb：
 
-```bash
-./gradlew :app:assembleDebug
+```bat
+adb devices
+adb -s <设备序列号> install -r -t "C:\Users\admin\Downloads\DemoActivity-sideload.apk"
 ```
+
+两台模拟器各执行一次，序列号以 `adb devices` 为准。雷电 / MuMu 请用它们自己目录里的 `adb.exe`。APK 大约 20MB，只有几 KB 就是下错了。
 
 ## 目录里有什么
 
