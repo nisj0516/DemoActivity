@@ -35,6 +35,7 @@ fun DemoCategory.label(): String {
         DemoCategory.Loader -> "加载器 / Canvas"
         DemoCategory.Gesture -> "手势交互"
         DemoCategory.Canvas -> "粒子与场域"
+        DemoCategory.Advanced -> "高级效果"
         DemoCategory.Preset -> "预设动效"
         DemoCategory.Integration -> "第三方库"
         DemoCategory.Xml -> "Java / XML"

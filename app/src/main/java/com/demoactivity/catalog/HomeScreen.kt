@@ -128,6 +128,7 @@ private fun accentFor(category: DemoCategory) = when (category) {
     DemoCategory.Loader -> AccentCyan
     DemoCategory.Gesture -> AccentPink
     DemoCategory.Canvas -> AccentMint
+    DemoCategory.Advanced -> AccentPink
     DemoCategory.Preset -> AccentAmber
     DemoCategory.Integration -> AccentViolet.copy(alpha = 0.75f)
     DemoCategory.Xml -> AccentCyan.copy(alpha = 0.7f)

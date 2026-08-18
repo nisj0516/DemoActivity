@@ -29,10 +29,13 @@ import com.demoactivity.compose.CounterDemo
 import com.demoactivity.compose.CrossfadeDemo
 import com.demoactivity.compose.EasingDemo
 import com.demoactivity.compose.FabSpringDemo
+import com.demoactivity.compose.GaussianBlurDemo
 import com.demoactivity.compose.HeartDemo
 import com.demoactivity.compose.LottieDemo
 import com.demoactivity.compose.MaterialMotionDemo
+import com.demoactivity.compose.MetaballDemo
 import com.demoactivity.compose.PacmanDemo
+import com.demoactivity.compose.ParticleFieldDemo
 import com.demoactivity.compose.PresetDemo
 import com.demoactivity.compose.RadialFabDemo
 import com.demoactivity.compose.SharedBoundsDemo
@@ -43,6 +46,7 @@ import com.demoactivity.compose.SwipeCardsDemo
 import com.demoactivity.compose.ThreeBounceDemo
 import com.demoactivity.compose.TwinCircleDemo
 import com.demoactivity.compose.VisibilityDemo
+import com.demoactivity.compose.WaterRippleDemo
 import com.demoactivity.compose.WaveFieldDemo
 import com.demoactivity.compose.WaveRingsDemo
 import com.demoactivity.xml.XmlHostDemo
@@ -72,6 +76,9 @@ fun DemoScreen(
             DemoId.SpringDrag,
             DemoId.Confetti,
             DemoId.RadialFab,
+            DemoId.WaterRipple,
+            DemoId.ParticleField,
+            DemoId.Metaball,
             -> false
             DemoId.ContentSize,
             DemoId.Visibility,
@@ -91,6 +98,7 @@ fun DemoScreen(
             DemoId.Clock,
             DemoId.ArcRotation,
             DemoId.WaveField,
+            DemoId.GaussianBlur,
             DemoId.Presets,
             DemoId.MaterialMotion,
             DemoId.Lottie,
@@ -142,6 +150,10 @@ private fun DemoBody(id: DemoId) {
         DemoId.RadialFab -> RadialFabDemo()
         DemoId.Confetti -> ConfettiDemo()
         DemoId.WaveField -> WaveFieldDemo()
+        DemoId.WaterRipple -> WaterRippleDemo()
+        DemoId.ParticleField -> ParticleFieldDemo()
+        DemoId.GaussianBlur -> GaussianBlurDemo()
+        DemoId.Metaball -> MetaballDemo()
         DemoId.Presets -> PresetDemo()
         DemoId.MaterialMotion -> MaterialMotionDemo()
         DemoId.Lottie -> LottieDemo()

@@ -1,6 +1,6 @@
 # GitHub 动效来源
 
-本仓库不能在 GitHub 上替你 fork 别人的项目（当前环境的 `gh` 只读）。做法是：检索高星 / 对口的动效仓库，把效果收进同一个 Compose 目录，并在每条 Demo 上标明出处。
+本仓库不能在 GitHub 上替你 fork 别人的项目。Cursor Cloud Agent 里的 `gh` 被平台做成只读：可以搜仓库、看代码，但不能 `gh repo fork`、建 Issue。这不是本仓库的设置，本地 GitHub 网页或你自己的 token 仍然可以 fork。做法是：检索高星 / 对口的动效仓库，把效果收进同一个 Compose 目录，并在每条 Demo 上标明出处。
 
 优先 Kotlin + Compose；Java / XML 放在最后一组。
 
@@ -14,7 +14,9 @@
 | [nomanr/animate-compose](https://github.com/nomanr/animate-compose) | 170+ | CSS 风格预设（Bounce / Shake / Fade / Zoom…） |
 | [fornewid/material-motion-compose](https://github.com/fornewid/material-motion-compose) | 660+ | Maven 依赖：Shared Axis / Fade Through |
 | [airbnb/lottie-android](https://github.com/airbnb/lottie-android) | 35k+ | Maven 依赖：Lottie Compose；示例 JSON 来自官方 sample |
-| [daimajia/AndroidViewAnimations](https://github.com/daimajia/AndroidViewAnimations) | 12k+ | Java/XML 入场效果对照（bounce / shake / fade / rotate / slide） |
+| [CuriousNikhil/compose-particle-system](https://github.com/CuriousNikhil/compose-particle-system) | 90+ | 粒子发射器 / 重力 / 寿命 |
+| [chrisbanes/haze](https://github.com/chrisbanes/haze) | 2.4k+ | 背景模糊 / 毛玻璃对照 |
+| [skydoves/Cloudy](https://github.com/skydoves/Cloudy) | 1.2k+ | Compose 模糊与液态玻璃 |
 
 ## 检索时对照、未整库搬迁
 
